@@ -34,6 +34,10 @@ go run ./cmd/p2mr-vectors -verify-spend \
   -control c1
 ```
 
+## Ongoing Notes
+
+Live field notes, BIP-360/BIP-363 vector updates, and follow-up Bitcoin post-quantum experiments are posted first on X at [@quantum_ket](https://x.com/quantum_ket).
+
 ## License
 
 MIT.
